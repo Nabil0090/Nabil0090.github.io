@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nabil Walid Rafat</title>
-  <meta name="description" content="Nabil Walid Rafat, CSE graduate from BRAC University and research intern working on LLM safety, multimodal learning, agentic AI, geospatial AI, and medical imaging.">
+  <meta name="description" content="Nabil Walid Rafat, CSE graduate from BRAC University and research intern working on LLM safety, multimodal learning, agentic AI, and bioinformatics.">
   <style>
     :root {
       --text: #494e52;
@@ -18,22 +18,24 @@
       --muted: #646b70;
       --strong-hover: #000;
       --bg: #fff;
+      --name: #1a5fb4;
       --font: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
     }
 
     :root[data-theme="dark"] {
       color-scheme: dark;
-      --text: #d3d6d9;
-      --dark: #f4f5f6;
-      --light: #a9b0b5;
+      --text: #c9ced3;
+      --dark: #f1f3f5;
+      --light: #9aa2a9;
       --link: #5cc3dc;
       --link-hover: #8ad6e8;
-      --line: #43484c;
-      --footer: #222527;
-      --footer-line: #43484c;
-      --muted: #a9b0b5;
+      --name: #58a6ff;
+      --line: #2b3035;
+      --footer: #0b0d0e;
+      --footer-line: #2b3035;
+      --muted: #9aa2a9;
       --strong-hover: #fff;
-      --bg: #2a2d30;
+      --bg: #101214;
     }
 
     * { box-sizing: border-box; }
@@ -85,7 +87,9 @@
     }
 
     .masthead a:hover { color: var(--strong-hover); border-bottom-color: var(--line); }
-    .masthead .site-title { margin-right: 14px; font-weight: 700; }
+    .masthead .site-title { margin-right: 14px; font-size: 18px; font-weight: 800; }
+    .masthead .site-title a,
+    .masthead .site-title a:hover { color: var(--name); border-bottom-color: var(--name); }
     .masthead a.selected { color: var(--dark); border-bottom-color: var(--text); }
 
     .layout {
@@ -176,25 +180,17 @@
     .work p { margin-bottom: 10px; }
     .work p:last-child { margin-bottom: 0; }
 
-    .work.has-figure { display: grid; grid-template-columns: 310px minmax(0, 1fr); gap: 28px; align-items: start; }
+    .work.has-figure { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 28px; align-items: start; }
 
-    .figure { display: block; margin-top: 4px; font-size: 12.5px; text-align: center; text-decoration: none; color: var(--muted); }
-    .figure:hover { color: var(--link); }
-
-    .figure span {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 6px;
-      padding: 12px 8px;
+    .figure {
+      margin: 4px 0 0;
+      padding: 10px 8px;
       border: 1px solid var(--line);
       border-radius: 10px;
       background: #fff;
     }
 
-    .figure img { display: block; max-width: 100%; max-height: 100%; }
-
-    .interests li { margin-bottom: 10px; }
+    .figure img { display: block; width: 100%; height: auto; pointer-events: none; }
 
     .news { padding: 0; list-style: none; }
 
@@ -229,7 +225,7 @@
       .masthead ul::before { content: ""; order: 2; width: 100%; }
       .masthead li:not(.site-title):not(.theme-item) { order: 3; }
       .work.has-figure { grid-template-columns: 1fr; gap: 16px; }
-      .figure span { padding: 10px; }
+      .figure { max-width: 320px; }
       .layout { grid-template-columns: 1fr; gap: 28px; padding-top: 24px; }
       .sidebar { position: static; display: grid; grid-template-columns: 96px 1fr; gap: 0 18px; align-items: center; }
       .avatar { width: 96px; height: 96px; padding: 3px; }
@@ -240,7 +236,7 @@
     }
 
     @media (max-width: 480px) {
-      .masthead a { font-size: 15px; }
+      .masthead li:not(.site-title) a { font-size: 15px; }
       .news li { grid-template-columns: 1fr; gap: 0; }
     }
 
@@ -252,7 +248,7 @@
   <script>
     document.documentElement.className = "js";
     try {
-      if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
+      if (localStorage.getItem("theme") === "light") document.documentElement.dataset.theme = "light";
     } catch (e) {}
   </script>
 </head>
@@ -279,8 +275,9 @@
         <li><a href="#publications">Publications</a></li>
         <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
         <li><a href="#achievements">Achievements</a></li>
-        <li class="theme-item"><button class="theme-btn" type="button" aria-label="Switch to dark mode"><svg class="icon icon-moon"><use href="#i-moon"/></svg><svg class="icon icon-sun"><use href="#i-sun"/></svg><span class="theme-label">Dark</span></button></li>
+        <li class="theme-item"><button class="theme-btn" type="button" aria-label="Switch to light mode"><svg class="icon icon-moon"><use href="#i-moon"/></svg><svg class="icon icon-sun"><use href="#i-sun"/></svg><span class="theme-label">Light</span></button></li>
       </ul>
     </nav>
   </header>
@@ -308,113 +305,83 @@
       <section class="page active" data-page="home">
         <h1>Nabil Walid Rafat</h1>
 
-        <p>I'm a Computer Science and Engineering graduate from <a href="https://www.bracu.ac.bd/" target="_blank" rel="noopener">BRAC University</a>, working on making AI systems safer and more reliable. I'm currently a <strong>Research Intern at Elite Research Lab</strong> and at <strong>AMIR Lab</strong>.</p>
+        <p>I am a recent Computer Science and Engineering graduate of BRAC University and a Research Intern at Elite Research Lab and AMIR Lab. My research focuses on building safe and reliable AI systems, with an emphasis on LLM safety, multimodal learning, and agentic AI. I am especially interested in bioinformatics, where I work with DNA language models and AI agents that reason over genomic sequences. I also work on remote sensing and medical imaging, from mapping rice seasons in Bangladesh to brain tumor segmentation.</p>
 
-        <p>I started out on the engineering side of machine learning, building things like RAG chatbots and forecasting models. Somewhere along the way, I got more curious about why models behave the way they do than about just getting them to work, and that curiosity pulled me into research.</p>
-
-        <p>My first real research project was my undergraduate thesis, where I looked at how easily language models can be tricked into saying things they shouldn't. I spent months throwing jailbreak prompts at different LLMs, which turned into my first paper at ICECTE 2026. That work also led to Dynamic Gated Distillation, a way to make small models safer without making them worse at reasoning.</p>
-
-        <p>After graduating, I moved into vision-language models at AMIR Lab. There I built <strong>MGQ-Former</strong>, a model that answers questions about satellite images while holding on to the small regional details most models tend to blur out. I'm also developing <strong>CisRAG</strong>, an agentic system for genomics that first decides where to look and which sources to trust, then reasons over raw DNA sequences.</p>
-
-        <p>At Elite Research Lab, I work on two problems. The first is geospatial: I'm leading a study on whether yearly satellite embeddings can still see the rice seasons of Bangladesh. The second is medical imaging: I co-developed <strong>U-RAC</strong>, a training method that helps brain tumor segmentation models handle uncertain tumor boundaries.</p>
-
-        <p>You can see the diagrams and details of each project on the <a href="#research">Research</a> page. I'm open to research collaborations and graduate research opportunities, so if any of this overlaps with what you're working on, write to me at <a href="mailto:nabilrafat07@gmail.com">nabilrafat07@gmail.com</a>.</p>
+        <h2>Education</h2>
+        <p>B.Sc. in Computer Science and Engineering<br>BRAC University, 2022 – 2026</p>
 
         <h2>Research Interests</h2>
-        <ul class="interests">
-          <li><strong>LLM Safety and Alignment:</strong> how LLMs fail under jailbreak prompts, and post-training methods like knowledge distillation that make small models safer while keeping their reasoning.</li>
-          <li><strong>Multimodal Learning:</strong> vision-language models and Q-Former style fusion, especially where small regional details matter.</li>
-          <li><strong>Retrieval-Augmented and Agentic AI:</strong> systems that send each question to the right source and stay silent when the evidence is weak.</li>
-          <li><strong>Geospatial AI:</strong> satellite embeddings and radar time series for mapping crops and land.</li>
-          <li><strong>AI4Science:</strong> DNA language models for promoter and enhancer classification, and agents that reason over genomic sequences.</li>
-          <li><strong>Uncertainty-Aware Medical Imaging:</strong> segmentation models that know where they are unsure, such as tumor boundaries.</li>
+        <ul>
+          <li>LLM Safety and Alignment</li>
+          <li>Multimodal Learning</li>
+          <li>Agentic AI and Retrieval-Augmented Generation</li>
+          <li>Bioinformatics and Genomics</li>
+          <li>Remote Sensing and Geospatial AI</li>
+          <li>Medical Imaging</li>
         </ul>
 
         <h2>News</h2>
         <ul class="news">
-          <li><time datetime="2026-12">12/2026</time><span>Preparing three manuscripts: <strong>CisRAG</strong>, <strong>U-RAC</strong>, and our rice season study with <strong>AlphaEarth</strong> embeddings.</span></li>
-          <li><time datetime="2026-09">09/2026</time><span>Joined <strong>Elite Research Lab</strong> as a Research Intern.</span></li>
-          <li><time datetime="2026-09">09/2026</time><span><strong>MGQ-Former</strong> submitted to the IEEE Open Journal of the Computer Society. Now under review.</span></li>
-          <li><time datetime="2026-02">02/2026</time><span>Joined <strong>AMIR Lab</strong> as a Research Intern.</span></li>
-          <li><time datetime="2026-01">01/2026</time><span>Presented <strong>Comparative Analysis of LLMs Against Jailbreak Prompts</strong> at ICECTE 2026, RUET, Rajshahi.</span></li>
-          <li><time datetime="2026-01">01/2026</time><span>Graduated with a B.Sc. in Computer Science and Engineering from <strong>BRAC University</strong>.</span></li>
+          <li><time datetime="2026-09">09/2026</time><span><strong>Joined</strong> Elite Research Lab as a Research Intern.</span></li>
+          <li><time datetime="2026-09">09/2026</time><span>MGQ-Former <strong>submitted</strong> to the IEEE Open Journal of the Computer Society.</span></li>
+          <li><time datetime="2026-02">02/2026</time><span><strong>Joined</strong> AMIR Lab as a Research Intern.</span></li>
+          <li><time datetime="2026-01">01/2026</time><span><strong>Presented</strong> our paper on LLM jailbreak prompts at ICECTE 2026.</span></li>
+          <li><time datetime="2026-01">01/2026</time><span><strong>Graduated</strong> from BRAC University.</span></li>
         </ul>
-
-        <h2>Education</h2>
-        <h3>B.Sc. in Computer Science and Engineering</h3>
-        <p class="meta">BRAC University, Dhaka, Bangladesh | Jan 2022 – Jan 2026 | CGPA 3.21 / 4.00</p>
-        <ul>
-          <li><strong>Thesis (grade A):</strong> Dynamic Gated Distillation: Dual-Teacher Framework for Jailbreak Prevention in LLMs with Preserved Reasoning. Supervisor: Prof. Amitabha Chakrabarty.</li>
-          <li><strong>Relevant coursework:</strong> Linear Algebra and Fourier Analysis, Integral Calculus and Differential Equations, Statistics and Probability, Bioinformatics I, Natural Language Processing II, Algorithms.</li>
-          <li><strong>Dean's List</strong>, Summer 2024.</li>
-        </ul>
-        <h3>Higher Secondary Certificate, Science</h3>
-        <p class="meta">Dhaka College, Dhaka, Bangladesh | 2020 | GPA 5.00</p>
-        <h3>Secondary School Certificate</h3>
-        <p class="meta">Ideal School and College, Dhaka, Bangladesh | 2018 | GPA 5.00</p>
       </section>
 
       <section class="page" data-page="research">
         <h1>Research</h1>
 
         <article class="work has-figure">
-          <a class="figure" href="mgq-former.png" target="_blank" rel="noopener"><span><img src="mgq-former.png" alt="MGQ-Former architecture: image, text and mask encoders feeding a tri-modal fusion block and dual-path gated pooling"></span>Click to enlarge</a>
+          <div class="figure"><img src="mgq-former.png" alt="MGQ-Former architecture overview" draggable="false"></div>
           <div>
             <h2>MGQ-Former: Mask Guided Tri-Modal Fusion Framework for Remote Sensing VQA</h2>
-            <p class="meta">First author | Under review at IEEE Open Journal of the Computer Society | AMIR Lab</p>
-            <p>Models that answer questions about satellite images often lose small regional details, so they struggle with questions like "how many buildings are near the road?". MGQ-Former adds a third input, a segmentation mask, next to the image and the question.</p>
-            <p>A small set of learned queries reads the image, text and mask one after another. A dual-path gated pooling step then balances the global view with local details before giving the answer. The image and text encoders (CLIP and RoBERTa) stay frozen, so only 36.6M parameters are trained.</p>
-            <p><strong>Results:</strong> 78.27% ± 0.04% accuracy on EarthVQA over 3 seeds, with 11% fewer trainable parameters than SOBA. It has the best relational counting accuracy among the compared methods (75.43%, 7.57 points above SOBA). The mask branch adds 0.82 points and dual-path pooling adds another 1.02.</p>
+            <p class="meta">First author | Under review at IEEE Open Journal of the Computer Society</p>
+            <p>MGQ-Former answers questions about satellite images. It adds segmentation masks as a third input next to the image and the text, and uses Q-Former fusion with dual-path gated pooling to keep small regional details. It reaches <strong>78.27%</strong> accuracy on EarthVQA, with the best relational counting score among the compared methods.</p>
           </div>
         </article>
 
         <article class="work has-figure">
-          <a class="figure" href="cisrag.png" target="_blank" rel="noopener"><span><img src="cisrag.png" alt="CisRAG pipeline: query decomposition, evidence retrieval from three sources, and response generation"></span>Click to enlarge</a>
+          <div class="figure"><img src="cisrag.png" alt="CisRAG pipeline overview" draggable="false"></div>
           <div>
             <h2>CisRAG: A Confidence-Routed Agentic RAG Framework for Promoter and Enhancer Reasoning from Raw DNA Sequence</h2>
-            <p class="meta">In preparation for the Journal of Biomedical Informatics | AMIR Lab</p>
-            <p>When you give an LLM a raw DNA sequence and ask what it does, the answer is close to a random guess. CisRAG fixes this by giving the LLM real evidence. It breaks the question into parts and sends each part to the source that can answer it.</p>
-            <p>There are three sources: a fine-tuned Omni-DNA classifier, a knowledge base of 52,876 known promoters and enhancers, and a motif scanner. If the classifier is not confident, the system checks the knowledge base too. If no good match exists, it says so instead of making something up.</p>
-            <p><strong>Results:</strong> I built a benchmark of 2,100 questions and compared 8 systems on Qwen2.5-7B and Llama-3.1-8B. Classification accuracy rose from 48–60% (LLM alone) to 93–95%, with 99.5% on gene lookup and 98% on motifs. It uses about 23% fewer source calls than asking every source, and runs on a single 8 GB laptop GPU.</p>
+            <p class="meta">In preparation for the Journal of Biomedical Informatics</p>
+            <p>CisRAG is an agentic RAG framework that answers questions about raw DNA sequences. It routes each question to a fine-tuned DNA language model, a knowledge base, or a motif scanner, and checks further when it is not confident. It raises classification accuracy from 48–60% (LLM alone) to <strong>93–95%</strong>.</p>
           </div>
         </article>
 
         <article class="work has-figure">
-          <a class="figure" href="urac.png" target="_blank" rel="noopener"><span><img src="urac.png" alt="U-RAC training pipeline: two views of a scan, predictive uncertainty, boundary map and combined loss"></span>Click to enlarge</a>
+          <div class="figure"><img src="urac.png" alt="U-RAC training pipeline overview" draggable="false"></div>
           <div>
             <h2>Beyond Volumetric Overlap: Uncertainty-Guided Consistency for Boundary-Precise Tumor Segmentation</h2>
-            <p class="meta">Second author | In preparation | Elite Research Lab</p>
-            <p>A segmentation model can get a high overall score and still draw the tumor edge wrong, and the edge is what matters for surgery and radiotherapy planning. This paper introduces U-RAC, a training loss that focuses only on the unclear parts of the tumor boundary.</p>
-            <p>The model sees two slightly different views of the same scan. Where the two predictions disagree near the boundary and the model is unsure, U-RAC pushes them to agree. I co-developed the method and ran experiments with U-Net, U-Net++ and SegResNet on BraTS 2D, plus a zero-shot test on ISLES 2022 stroke MRI.</p>
-            <p><strong>Results:</strong> boundary error (HD95) dropped to 11.86 mm with U-Net++, 3.4% lower. SegResNet with U-RAC reached 12.81 mm using only 1.58M parameters, 55 times fewer than UNETR.</p>
+            <p class="meta">Second author | In preparation</p>
+            <p>U-RAC is a training loss for brain tumor segmentation that focuses only on the uncertain parts of the tumor boundary. I co-developed the method and ran experiments on BraTS 2D, with a zero-shot test on ISLES 2022. It lowers the boundary error (HD95) to <strong>11.86 mm</strong> with U-Net++.</p>
           </div>
         </article>
 
         <article class="work">
           <h2>Do Annual Earth Embeddings See the Seasons?</h2>
-          <p class="meta">First author | In preparation for the ISPRS Journal of Photogrammetry and Remote Sensing | Elite Research Lab</p>
-          <p>Models like Google DeepMind's AlphaEarth Foundations compress a full year of satellite data into one short vector for each place on Earth. That is very handy, but does a yearly summary still remember what happened in each season? Bangladesh is a good place to test this, because the same field can grow Boro, Aus and Aman rice in one year.</p>
-          <p>I built the full pipeline, from data collection to evaluation. It uses 9,600 sample points across all eight divisions and compares AlphaEarth and TESSERA embeddings with Sentinel-1 radar and Sentinel-2 optical time series. Each model is tested on a division it has never seen, so the scores show how well it works in new places. We also test how much a few in-season radar images can add to the yearly embeddings.</p>
+          <p class="meta">First author | In preparation for the ISPRS Journal of Photogrammetry and Remote Sensing</p>
+          <p>This study asks whether yearly satellite embeddings, such as Google DeepMind's AlphaEarth, still capture the Boro, Aus and Aman rice seasons of Bangladesh. I built the full pipeline with 9,600 sample points across all eight divisions, and compared the embeddings with Sentinel-1 and Sentinel-2 time series.</p>
         </article>
 
         <article class="work">
           <h2>Dynamic Gated Distillation: Dual-Teacher Framework for Jailbreak Prevention in LLMs with Preserved Reasoning</h2>
-          <p class="meta">B.Sc. thesis | BRAC University, 2026 | [<a href="https://dspace.bracu.ac.bd/items/d3985046-154f-4878-8df1-b97318ef9309" target="_blank" rel="noopener">Link</a>]</p>
-          <p>Making a small LLM safer often makes it worse at everything else. In this work, a small Llama-3.2-1B student learns from two teachers: one for general ability and one for safety. A harm-score model reads each prompt and decides how much the student should listen to each teacher.</p>
-          <p>I co-developed the framework and implemented the harm-score model, the gating, and the distillation loss.</p>
-          <p><strong>Results:</strong> the jailbreak success rate fell from 67.85% to 3.39% on 1,860 test prompts, while general reasoning (MMLU) stayed almost the same, 42.13% against 42.81%.</p>
+          <p class="meta">B.Sc. thesis, BRAC University, 2026 | [<a href="https://dspace.bracu.ac.bd/items/d3985046-154f-4878-8df1-b97318ef9309" target="_blank" rel="noopener">Link</a>]</p>
+          <p>A small LLM learns from two teachers, one for general ability and one for safety, while a harm score decides how much to follow each. It cuts the jailbreak success rate from 67.85% to <strong>3.39%</strong> and keeps general reasoning almost unchanged.</p>
         </article>
 
         <article class="work">
           <h2>Comparative Analysis of LLMs Against Jailbreak Prompts</h2>
           <p class="meta">Third author | ICECTE 2026, IEEE | [<a href="https://doi.org/10.1109/ICECTE69292.2026.11429310" target="_blank" rel="noopener">DOI</a>]</p>
-          <p>We tested how well open LLMs resist jailbreak attacks. The study runs three attacks (GCG, PAIR and DSN) on Mistral-7B, Llama-3.1-8B and Qwen-2.5-7B, and checks how much two defenses, SmoothLLM and a perplexity filter, can help. I presented this paper at the conference.</p>
+          <p>We tested how well Mistral, Llama and Qwen models resist three jailbreak attacks (GCG, PAIR and DSN), and how much two defenses can help.</p>
         </article>
       </section>
 
       <section class="page" data-page="publications">
         <h1>Publications</h1>
-        <p>Project details and diagrams are on the <a href="#research">Research</a> page. See also my <a href="https://scholar.google.com/citations?user=a8mQXkAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> profile.</p>
+        <p>Project summaries are on the <a href="#research">Research</a> page. See also my <a href="https://scholar.google.com/citations?user=a8mQXkAAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a> profile.</p>
 
         <h2>Under Review</h2>
         <div class="pub">
@@ -487,17 +454,6 @@
           <li>Implemented the RoBERTa-based harm-score predictor, the sigmoid gating, the distillation loss, and response-only instruction masking.</li>
           <li>Reduced the jailbreak attack success rate from <strong>67.85% to 3.39%</strong> on 1,860 test prompts, with less than a one-point drop in MMLU.</li>
         </ul>
-
-        <h2>Technical Skills</h2>
-        <ul>
-          <li><strong>Research:</strong> knowledge distillation, LLM fine-tuning, jailbreak and safety evaluation, multimodal fusion (Q-Former), agentic RAG, ablation studies, spatial cross-validation</li>
-          <li><strong>Programming:</strong> Python, PyTorch, scikit-learn, C, SQL, Bash</li>
-          <li><strong>Models:</strong> CLIP, RoBERTa, Llama 3.x, Qwen2.5, Omni-DNA</li>
-          <li><strong>Data:</strong> Sentinel-1 SAR, AlphaEarth Foundations embeddings, EarthVQA, Genomic Benchmarks, EPDnew, ENCODE SCREEN</li>
-          <li><strong>Tools:</strong> Linux, Git, LlamaIndex, ChromaDB, FAISS, FastAPI, Streamlit, Ollama</li>
-          <li><strong>Web:</strong> MongoDB, Express.js, React, Node.js</li>
-          <li><strong>Languages:</strong> English (IELTS 7.0), Bengali (native)</li>
-        </ul>
       </section>
 
       <section class="page" data-page="projects">
@@ -526,6 +482,69 @@
         <p>A full-stack food ordering app built for the System Design course (CSE471).</p>
 
         <p><a href="https://github.com/Nabil0090" target="_blank" rel="noopener">More on GitHub</a></p>
+      </section>
+
+      <section class="page" data-page="skills">
+        <h1>Skills</h1>
+
+        <h2>Bioinformatics and Genomics</h2>
+        <ul>
+          <li><strong>DNA language models:</strong> Omni-DNA fine-tuning, promoter and enhancer classification</li>
+          <li><strong>Sequence analysis:</strong> FASTA, FASTQ, sequence alignment, k-mer similarity search, motif scanning (Memelite/FIMO)</li>
+          <li><strong>Expression analysis:</strong> scRNA-seq, gene expression, clustering, PCA</li>
+          <li><strong>Databases:</strong> EPDnew, ENCODE SCREEN, JASPAR, Genomic Benchmarks</li>
+        </ul>
+
+        <h2>Agentic AI and RAG</h2>
+        <ul>
+          <li><strong>Methods:</strong> query decomposition, source routing, confidence-based escalation, abstention, tool use</li>
+          <li><strong>Retrieval:</strong> FAISS, ChromaDB, embeddings, document chunking</li>
+          <li><strong>Frameworks:</strong> LlamaIndex, Ollama, FastAPI, Streamlit</li>
+          <li><strong>Evaluation:</strong> benchmark design, baseline comparison, ablation studies</li>
+        </ul>
+
+        <h2>Multimodal Learning</h2>
+        <ul>
+          <li><strong>Architectures:</strong> Q-Former, cross-attention fusion, gated pooling, vision-language models</li>
+          <li><strong>Models:</strong> CLIP ViT-B/16, RoBERTa</li>
+          <li><strong>Tasks:</strong> visual question answering on satellite images (EarthVQA)</li>
+        </ul>
+
+        <h2>LLM Safety</h2>
+        <ul>
+          <li><strong>Attacks:</strong> GCG, PAIR, DSN</li>
+          <li><strong>Defenses:</strong> knowledge distillation, safety fine-tuning, SmoothLLM, perplexity filtering</li>
+          <li><strong>Evaluation:</strong> attack success rate, LLM-as-a-judge, JailbreakBench, MMLU</li>
+          <li><strong>Models:</strong> Llama 3.x, Qwen2.5, Mistral</li>
+        </ul>
+
+        <h2>Medical Imaging</h2>
+        <ul>
+          <li><strong>Segmentation models:</strong> U-Net, U-Net++, SegResNet</li>
+          <li><strong>Methods:</strong> uncertainty estimation, consistency training, boundary-aware loss, zero-shot testing</li>
+          <li><strong>Datasets and metrics:</strong> BraTS 2D, ISLES 2022, Dice, HD95</li>
+        </ul>
+
+        <h2>Remote Sensing and Geospatial AI</h2>
+        <ul>
+          <li><strong>Data:</strong> Sentinel-1 SAR, Sentinel-2, AlphaEarth Foundations, TESSERA</li>
+          <li><strong>Tools:</strong> Google Earth Engine</li>
+          <li><strong>Methods:</strong> time series analysis, stratified sampling, spatial cross-validation, bootstrap significance testing</li>
+        </ul>
+
+        <h2>Programming and Tools</h2>
+        <ul>
+          <li><strong>Languages:</strong> Python, C, SQL, Bash</li>
+          <li><strong>Machine learning:</strong> PyTorch, scikit-learn, CUDA, LLM fine-tuning, LSTM, image processing</li>
+          <li><strong>Web development:</strong> MongoDB, Express.js, React, Node.js</li>
+          <li><strong>Tools:</strong> Linux, Git, GitHub, LaTeX, Figma</li>
+        </ul>
+
+        <h2>Languages</h2>
+        <ul>
+          <li><strong>English:</strong> IELTS 7.0</li>
+          <li><strong>Bengali:</strong> native</li>
+        </ul>
       </section>
 
       <section class="page" data-page="achievements">
