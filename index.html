@@ -5,42 +5,64 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nabil Walid Rafat</title>
   <meta name="description" content="Nabil Walid Rafat, CSE graduate from BRAC University and research intern working on LLM safety, multimodal learning, agentic AI, and bioinformatics.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --text: #494e52;
-      --dark: #33373a;
-      --light: #7a8288;
-      --link: #2f7f93;
-      --link-hover: #235f6e;
-      --line: #e6e8ea;
-      --footer: #f2f3f3;
-      --footer-line: #d5d8da;
-      --muted: #646b70;
-      --strong-hover: #000;
       --bg: #fff;
-      --name: #1a5fb4;
-      --font: -apple-system, BlinkMacSystemFont, "Roboto", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      --text: #494e52;
+      --title: #494e52;
+      --muted: #7a8288;
+      --side: #494e52;
+      --side-link: #494e52;
+      --side-icon: #494e52;
+      --link: #52adc8;
+      --link-hover: #3e8296;
+      --nav-bg: #fff;
+      --nav: #7a8288;
+      --nav-hover: #5c6266;
+      --active: #2563eb;
+      --bar: #bdc1c4;
+      --toggle: #444;
+      --toggle-bg: rgba(0, 0, 0, 0.08);
+      --line: #f2f3f3;
+      --avatar-line: #f2f3f3;
+      --footer: #f2f3f3;
+      --footer-line: #bdc1c4;
+      --footer-text: #7a8288;
+      --body-font: "Roboto", sans-serif;
+      --head-font: -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
     }
 
     :root[data-theme="dark"] {
       color-scheme: dark;
-      --text: #c9ced3;
-      --dark: #f1f3f5;
-      --light: #9aa2a9;
-      --link: #5cc3dc;
-      --link-hover: #8ad6e8;
-      --name: #58a6ff;
-      --line: #2b3035;
-      --footer: #0b0d0e;
-      --footer-line: #2b3035;
-      --muted: #9aa2a9;
-      --strong-hover: #fff;
-      --bg: #101214;
+      --bg: #1a1a1a;
+      --text: #e0e0e0;
+      --title: #e8e8e8;
+      --muted: #b0b0b0;
+      --side: #b0b0b0;
+      --side-link: #6eb3e0;
+      --side-icon: #fff;
+      --link: #6eb3e0;
+      --link-hover: #8fc4eb;
+      --nav-bg: #252525;
+      --nav: #c0c0c0;
+      --nav-hover: #e8e8e8;
+      --active: #6eb3e0;
+      --bar: rgba(255, 255, 255, 0.3);
+      --toggle: #c0c0c0;
+      --toggle-bg: rgba(255, 255, 255, 0.12);
+      --line: #404040;
+      --avatar-line: #404040;
+      --footer: #252525;
+      --footer-line: #404040;
+      --footer-text: #a0a0a0;
     }
 
     * { box-sizing: border-box; }
 
-    html { overflow-y: scroll; }
+    html { font-size: 18px; overflow-y: scroll; background: var(--bg); -webkit-text-size-adjust: 100%; }
 
     body {
       margin: 0;
@@ -49,138 +71,148 @@
       flex-direction: column;
       background: var(--bg);
       color: var(--text);
-      font-family: var(--font);
-      font-size: 16px;
-      line-height: 1.55;
+      font-family: var(--body-font);
+      font-weight: 300;
+      font-size: 1rem;
+      line-height: 1.5;
     }
 
     a { color: var(--link); }
     a:hover { color: var(--link-hover); }
-    a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+    strong { font-weight: 400; }
+    small { font-size: 0.75em; }
 
-    .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+    .wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 1rem; }
 
     .masthead {
       position: sticky;
       top: 0;
-      z-index: 10;
-      background: var(--bg);
+      z-index: 20;
+      background: var(--nav-bg);
       border-bottom: 1px solid var(--line);
+      font-family: var(--head-font);
     }
 
     .masthead ul {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 0 28px;
+      min-height: 69px;
       margin: 0;
-      padding: 12px 0;
+      padding: 12px 0 0;
       list-style: none;
     }
 
+    .masthead li { white-space: nowrap; }
+
     .masthead a {
+      position: relative;
       display: block;
-      padding: 6px 0 4px;
-      border-bottom: 2px solid transparent;
-      color: var(--text);
+      margin: 0 1rem;
+      padding: 0.5rem 0;
+      color: var(--nav);
       text-decoration: none;
     }
 
-    .masthead a:hover { color: var(--strong-hover); border-bottom-color: var(--line); }
-    .masthead .site-title { margin-right: 14px; font-size: 18px; font-weight: 800; }
-    .masthead .site-title a,
-    .masthead .site-title a:hover { color: var(--name); border-bottom-color: var(--name); }
-    .masthead a.selected { color: var(--dark); border-bottom-color: var(--text); }
+    .masthead a:hover { color: var(--nav-hover); }
 
-    .layout {
-      flex: 1;
-      display: grid;
-      grid-template-columns: 215px minmax(0, 1fr);
-      gap: 0 56px;
-      padding-top: 34px;
-      padding-bottom: 48px;
+    .masthead a::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 100%;
+      height: 4px;
+      background: var(--bar);
+      transform: scaleX(0);
     }
 
-    .sidebar { position: sticky; top: 90px; align-self: start; }
+    .masthead a:hover::before,
+    .masthead a.selected::before { transform: scaleX(1); }
 
-    .avatar {
-      display: block;
-      width: 175px;
-      height: 175px;
-      padding: 5px;
-      border: 1px solid var(--line);
-      border-radius: 50%;
-      object-fit: cover;
-      object-position: center top;
-    }
+    .masthead a.selected { color: var(--active); font-weight: 700; }
+    .masthead .site-title { padding-right: 1.5rem; }
+    .masthead .site-title a { margin-left: 0; font-weight: 700; }
 
-    .author-name { margin: 14px 0 6px; font-size: 18px; font-weight: 700; color: var(--dark); }
-    .author-bio { margin: 0 0 16px; font-size: 14px; line-height: 1.5; }
-
-    .author-links { margin: 0; padding: 0; list-style: none; font-size: 14.5px; }
-
-    .author-links li,
-    .author-links a { display: flex; align-items: flex-start; gap: 9px; }
-
-    .author-links li { margin-bottom: 7px; line-height: 1.4; }
-    .author-links a { color: inherit; text-decoration: none; }
-    .author-links a:hover { text-decoration: underline; }
-
-    .icon { width: 16px; height: 16px; margin-top: 2px; flex-shrink: 0; fill: currentColor; }
-
-    main { max-width: 860px; }
-
-    h1 { margin: 0 0 18px; font-size: 25px; line-height: 1.2; color: var(--dark); }
-
-    h2 {
-      margin: 34px 0 14px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--line);
-      font-size: 20px;
-      line-height: 1.25;
-      color: var(--dark);
-    }
-
-    h3 { margin: 24px 0 2px; font-size: 16.5px; line-height: 1.35; color: var(--dark); }
-    h2 + h3 { margin-top: 0; }
-
-    p { margin: 0 0 14px; }
-    strong { color: var(--dark); }
-    main ul { margin: 0 0 14px; padding-left: 22px; }
-    main li { margin-bottom: 7px; }
-
-    .meta { margin: 0 0 8px; font-size: 14.5px; color: var(--muted); }
-
-    .theme-item { margin-left: auto; }
+    .theme-item { margin-right: 0.5rem; }
 
     .theme-btn {
       display: inline-flex;
       align-items: center;
-      gap: 7px;
-      padding: 5px 11px;
-      border: 1px solid var(--line);
-      border-radius: 50px;
-      background: none;
-      color: var(--text);
-      font: inherit;
-      font-size: 14px;
+      justify-content: center;
+      width: 2.25rem;
+      height: 2.25rem;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--toggle);
       cursor: pointer;
     }
 
-    .theme-btn:hover { border-color: var(--light); }
-    .theme-btn:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-    .theme-btn .icon { margin-top: 0; }
+    .theme-btn:hover { background: var(--toggle-bg); }
+    .theme-btn svg { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
     .icon-sun, :root[data-theme="dark"] .icon-moon { display: none; }
     :root[data-theme="dark"] .icon-sun { display: block; }
 
-    .work { padding: 26px 0; border-bottom: 1px solid var(--line); }
-    .work:first-of-type { padding-top: 6px; }
-    .work:last-of-type { border-bottom: 0; }
-    .work h2 { margin: 0 0 4px; padding: 0; border: 0; font-size: 18.5px; line-height: 1.35; }
-    .work p { margin-bottom: 10px; }
-    .work p:last-child { margin-bottom: 0; }
+    .layout {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 21.19% minmax(0, 1fr);
+      padding-top: 2rem;
+      padding-bottom: 2.75rem;
+    }
 
-    .work.has-figure { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 28px; align-items: start; }
+    .sidebar { position: sticky; top: 106px; align-self: start; padding-right: 1.6rem; font-family: var(--head-font); }
+
+    .avatar {
+      display: block;
+      width: 175px;
+      height: auto;
+      padding: 5px;
+      border: 1px solid var(--avatar-line);
+      border-radius: 50%;
+    }
+
+    .author-name { margin: 10px 0; font-size: 1em; font-weight: 700; line-height: 1.2; color: var(--title); }
+    .author-bio { margin: 10px 0 20px; font-size: 0.75em; color: var(--title); }
+
+    .author-links { margin: 0; padding: 0; list-style: none; font-size: 0.75em; color: var(--side); }
+    .author-links li { margin-bottom: 0.5em; }
+    .author-links li.linked { margin-bottom: 0.64em; padding-top: 2px; }
+    .author-links a { color: var(--side-link); text-decoration: none; }
+    .author-links a:hover { text-decoration: underline; }
+
+    .icon { display: inline-block; width: 1.1em; height: 1.1em; margin-right: 0.45em; vertical-align: -0.18em; fill: var(--side-icon); }
+    .author-links a .icon { fill: currentColor; }
+
+    .page[data-page="home"] { max-width: 78.5%; }
+
+    h1, h2, h3 { margin: 2em 0 0.5em; font-family: var(--head-font); font-weight: 700; line-height: 1.2; }
+    h1 { margin-top: 0; font-size: 1.563em; line-height: 1; color: var(--title); }
+    h2 { font-size: 1.25em; }
+    h3 { font-size: 1em; }
+
+    main p { margin: 0 0 1.3em; }
+    main ul { margin: 1em 0; padding-left: 40px; }
+    main li { margin-bottom: 0.5em; }
+
+    .meta { margin: 0 0 0.5em; font-size: 0.75em; color: var(--muted); }
+
+    .news { display: grid; grid-template-columns: 90px 1fr; row-gap: 6px; }
+    .news time { font-weight: 700; }
+
+    .pub { margin-bottom: 1.3em; }
+    .pub p { margin: 0; }
+    .pub .title { font-weight: 400; }
+
+    .work { padding: 1.6em 0; border-bottom: 1px solid var(--line); }
+    .work:first-of-type { padding-top: 0.5em; }
+    .work:last-of-type { border-bottom: 0; }
+    .work h2 { margin: 0 0 0.25em; font-size: 1.1em; line-height: 1.3; }
+    .work p:last-child { margin-bottom: 0; }
+    .work.has-figure { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 2em; align-items: start; }
 
     .figure {
       margin: 4px 0 0;
@@ -192,52 +224,46 @@
 
     .figure img { display: block; width: 100%; height: auto; pointer-events: none; }
 
-    .news { padding: 0; list-style: none; }
-
-    .news li { display: grid; grid-template-columns: 84px 1fr; gap: 10px; }
-    .news time { font-weight: 700; color: var(--dark); font-variant-numeric: tabular-nums; }
-
-    .pub { margin-bottom: 20px; }
-    .pub p { margin: 0; }
-    .pub .title { font-weight: 700; color: var(--dark); }
-    .pub .venue { font-style: italic; }
-
-    footer {
-      background: var(--footer);
-      border-top: 1px solid var(--footer-line);
-      font-size: 13px;
-      color: var(--muted);
-    }
-
-    footer .wrap { padding-top: 16px; padding-bottom: 16px; }
-    footer p { margin: 0; }
-    footer a { color: inherit; }
+    footer { background: var(--footer); border-top: 1px solid var(--footer-line); color: var(--footer-text); }
+    footer .wrap { padding-top: 1.6rem; padding-bottom: 1.8rem; }
+    footer p { margin: 0; font-size: 0.6875em; }
+    footer a { color: inherit; text-decoration: none; }
+    footer a:hover { color: inherit; text-decoration: underline; }
+    footer .follow { margin-bottom: 5px; font-family: var(--head-font); font-size: 0.75em; text-transform: uppercase; }
+    footer .follow strong, footer .follow a { margin-right: 10px; font-weight: 700; }
 
     .js .page { display: none; }
     .js .page.active { display: block; }
     html:not(.js) .page + .page { margin-top: 48px; }
 
-    @media (max-width: 860px) {
-      .masthead { position: static; }
-      .masthead ul { gap: 0 20px; padding: 8px 0; }
-      .masthead .site-title { margin-right: auto; }
-      .theme-item { order: 1; margin-left: 0; }
-      .masthead ul::before { content: ""; order: 2; width: 100%; }
-      .masthead li:not(.site-title):not(.theme-item) { order: 3; }
-      .work.has-figure { grid-template-columns: 1fr; gap: 16px; }
-      .figure { max-width: 320px; }
-      .layout { grid-template-columns: 1fr; gap: 28px; padding-top: 24px; }
-      .sidebar { position: static; display: grid; grid-template-columns: 96px 1fr; gap: 0 18px; align-items: center; }
-      .avatar { width: 96px; height: 96px; padding: 3px; }
-      .author-name { margin-top: 0; }
-      .author-bio { margin-bottom: 0; }
-      .author-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 16px; }
-      .author-links li { margin: 0; }
+    @media (max-width: 1240px) {
+      .masthead a { margin: 0 0.6rem; }
+      .masthead .site-title { padding-right: 0.3rem; }
+      .page[data-page="home"] { max-width: none; }
     }
 
-    @media (max-width: 480px) {
-      .masthead li:not(.site-title) a { font-size: 15px; }
-      .news li { grid-template-columns: 1fr; gap: 0; }
+    @media (max-width: 924px) {
+      .masthead { position: static; }
+      .masthead ul { padding: 8px 0; }
+      .masthead ul::before { content: ""; order: 2; width: 100%; }
+      .masthead li { order: 3; }
+      .masthead .site-title { order: 0; margin-right: auto; }
+      .masthead .theme-item { order: 1; margin-right: 0; }
+      .masthead a { margin: 0 1.1rem 0 0; }
+      .layout { grid-template-columns: 1fr; gap: 1.6rem; padding-top: 1.4rem; }
+      .sidebar { position: static; display: grid; grid-template-columns: 96px 1fr; gap: 0 18px; align-items: center; padding: 0; }
+      .avatar { width: 96px; padding: 3px; }
+      .author-name { margin: 0 0 6px; }
+      .author-bio { margin: 0; }
+      .author-links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 16px; }
+      .author-links li, .author-links li.linked { margin: 0; padding: 0; }
+    }
+
+    @media (max-width: 767px) {
+      html { font-size: 16px; }
+      .work.has-figure { grid-template-columns: 1fr; gap: 1em; }
+      .figure { max-width: 320px; }
+      .meta, small, .author-bio, .author-links { font-size: 0.85em; }
     }
 
     @media print {
@@ -262,14 +288,13 @@
     <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M12 2 1 8.500l4 2.340V17l7 4 7-4v-6.160l2-1.170V15h1.200V8.500L12 2Zm6.100 6.500L12 12.100 5.900 8.500 12 4.900l6.100 3.600ZM17 15.600l-5 2.860-5-2.860v-3.420l5 2.930 5-2.930v3.420Z"/></symbol>
     <symbol id="i-github" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-.87-.01-1.71-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.55-1.14-4.55-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.4 9.4 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.26 10.26 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></symbol>
     <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.8 0 0 .78 0 1.75v20.5C0 23.22.8 24 1.77 24h20.45c.98 0 1.78-.78 1.78-1.75V1.75C24 .78 23.2 0 22.22 0Z"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.500 14.600A8.500 8.500 0 0 1 9.400 3.500a.7.7 0 0 0-.95-.85A10 10 0 1 0 21.350 15.550a.7.7 0 0 0-.85-.95Z"/></symbol>
-    <symbol id="i-sun" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10ZM11 1h2v4h-2V1Zm0 18h2v4h-2v-4ZM1 11h4v2H1v-2Zm18 0h4v2h-4v-2ZM3.500 4.900l1.400-1.400 2.850 2.850-1.400 1.400L3.500 4.900Zm12.750 12.750 1.400-1.400 2.850 2.850-1.400 1.400-2.850-2.850ZM3.500 19.100l2.850-2.850 1.400 1.400L4.900 20.500l-1.400-1.400ZM16.250 6.350 19.100 3.500l1.400 1.400-2.850 2.850-1.400-1.400Z"/></symbol>
   </svg>
 
   <header class="masthead">
     <nav class="wrap" aria-label="Main">
       <ul>
         <li class="site-title"><a href="#home">Nabil Walid Rafat</a></li>
+        <li class="theme-item"><button class="theme-btn" type="button" aria-label="Switch to light mode"><svg class="icon-moon" viewBox="0 0 24 24"><path d="M20.500 13.200A8.500 8.500 0 1 1 10.800 3.500a6.700 6.700 0 0 0 9.700 9.700Z"/></svg><svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.500"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.930 4.930l1.410 1.410M17.660 17.660l1.410 1.410M4.930 19.070l1.410-1.410M17.660 6.340l1.410-1.410"/></svg></button></li>
         <li><a href="https://drive.google.com/file/d/1vnPXAHnRRU8GYKQej6YW7R2WdbDNdWNa/view?usp=sharing" target="_blank" rel="noopener">CV</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#publications">Publications</a></li>
@@ -277,7 +302,6 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#achievements">Achievements</a></li>
-        <li class="theme-item"><button class="theme-btn" type="button" aria-label="Switch to light mode"><svg class="icon icon-moon"><use href="#i-moon"/></svg><svg class="icon icon-sun"><use href="#i-sun"/></svg><span class="theme-label">Light</span></button></li>
       </ul>
     </nav>
   </header>
@@ -288,15 +312,15 @@
       <img class="avatar" src="profile.jpg" alt="Nabil Walid Rafat" onerror="this.onerror=null;this.src='profile.jpeg'">
       <div>
         <p class="author-name">Nabil Walid Rafat</p>
-        <p class="author-bio">CSE Graduate @ BRAC University<br>Research Intern @ Elite Research Lab and AMIR Lab</p>
+        <p class="author-bio">CSE Graduate @ BRAC University</p>
       </div>
       <ul class="author-links">
         <li><svg class="icon"><use href="#i-pin"/></svg>Dhaka, Bangladesh</li>
         <li><svg class="icon"><use href="#i-school"/></svg>BRAC University</li>
-        <li><a href="mailto:nabilrafat07@gmail.com"><svg class="icon"><use href="#i-email"/></svg>Email</a></li>
-        <li><a href="https://scholar.google.com/citations?user=a8mQXkAAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="icon"><use href="#i-scholar"/></svg>Google Scholar</a></li>
-        <li><a href="https://github.com/Nabil0090" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/nabil-walid-rafat-1920362b8/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+        <li class="linked"><a href="mailto:nabilrafat07@gmail.com"><svg class="icon"><use href="#i-email"/></svg>Email</a></li>
+        <li class="linked"><a href="https://scholar.google.com/citations?user=a8mQXkAAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="icon"><use href="#i-scholar"/></svg>Google Scholar</a></li>
+        <li class="linked"><a href="https://github.com/Nabil0090" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg>GitHub</a></li>
+        <li class="linked"><a href="https://www.linkedin.com/in/nabil-walid-rafat-1920362b8/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
       </ul>
     </aside>
 
@@ -307,10 +331,10 @@
 
         <p>I am a recent Computer Science and Engineering graduate of BRAC University and a Research Intern at Elite Research Lab and AMIR Lab. My research focuses on building safe and reliable AI systems, with an emphasis on LLM safety, multimodal learning, and agentic AI. I am especially interested in bioinformatics, where I work with DNA language models and AI agents that reason over genomic sequences. I also work on remote sensing and medical imaging, from mapping rice seasons in Bangladesh to brain tumor segmentation.</p>
 
-        <h2>Education</h2>
-        <p>B.Sc. in Computer Science and Engineering<br>BRAC University, 2022 – 2026</p>
+        <h3>Education</h3>
+        <p>B.Sc. in Computer Science and Engineering<br><small>BRAC University, 2022 – 2026</small></p>
 
-        <h2>Research Interests</h2>
+        <h3>Research Interests</h3>
         <ul>
           <li>LLM Safety and Alignment</li>
           <li>Multimodal Learning</li>
@@ -320,14 +344,14 @@
           <li>Medical Imaging</li>
         </ul>
 
-        <h2>News</h2>
-        <ul class="news">
-          <li><time datetime="2026-09">09/2026</time><span><strong>Joined</strong> Elite Research Lab as a Research Intern.</span></li>
-          <li><time datetime="2026-09">09/2026</time><span>MGQ-Former <strong>submitted</strong> to the IEEE Open Journal of the Computer Society.</span></li>
-          <li><time datetime="2026-02">02/2026</time><span><strong>Joined</strong> AMIR Lab as a Research Intern.</span></li>
-          <li><time datetime="2026-01">01/2026</time><span><strong>Presented</strong> our paper on LLM jailbreak prompts at ICECTE 2026.</span></li>
-          <li><time datetime="2026-01">01/2026</time><span><strong>Graduated</strong> from BRAC University.</span></li>
-        </ul>
+        <h3>News</h3>
+        <div class="news">
+          <time datetime="2026-09">09/2026</time><div><strong>Joined</strong> Elite Research Lab as a Research Intern.</div>
+          <time datetime="2026-09">09/2026</time><div>MGQ-Former <strong>submitted</strong> to the IEEE Open Journal of the Computer Society.</div>
+          <time datetime="2026-02">02/2026</time><div><strong>Joined</strong> AMIR Lab as a Research Intern.</div>
+          <time datetime="2026-01">01/2026</time><div><strong>Presented</strong> our paper on LLM jailbreak prompts at ICECTE 2026.</div>
+          <time datetime="2026-01">01/2026</time><div><strong>Graduated</strong> from BRAC University.</div>
+        </div>
       </section>
 
       <section class="page" data-page="research">
@@ -427,9 +451,7 @@
       <section class="page" data-page="experience">
         <h1>Experience</h1>
 
-        <h2>Research Experience</h2>
-
-        <h3>Research Intern, Elite Research Lab</h3>
+        <h2>Research Intern at Elite Research Lab</h2>
         <p class="meta">Queens, NY, USA (Remote) | Sep 2026 – Present | Supervisor: <strong>Md Kishor Morol</strong></p>
         <ul>
           <li>Leading a study on mapping Boro, Aus and Aman rice seasons across Bangladesh, comparing AlphaEarth and TESSERA embeddings with Sentinel-1 and Sentinel-2 time series.</li>
@@ -438,7 +460,7 @@
           <li>Ran the U-RAC experiments on U-Net, U-Net++ and SegResNet with BraTS 2D, plus a zero-shot stress test on ISLES 2022 stroke MRI.</li>
         </ul>
 
-        <h3>Research Intern, AMIR Lab</h3>
+        <h2>Research Intern at AMIR Lab</h2>
         <p class="meta">Dhaka, Bangladesh (Remote) | Feb 2026 – Present | Supervisor: <strong>Dr. M. Firoz Mridha</strong>, Professor and Head, Dept. of Computer Science, AIUB</p>
         <ul>
           <li>Designed <strong>MGQ-Former</strong>, a tri-modal fusion architecture for remote sensing VQA that adds segmentation masks to frozen CLIP and RoBERTa features. It reaches <strong>78.27%</strong> accuracy on EarthVQA (average of 3 seeds).</li>
@@ -447,7 +469,7 @@
           <li>Built a 2,100-question benchmark and compared 8 systems on two LLMs. CisRAG raised classification accuracy from 48–60% (LLM alone) to <strong>93–95%</strong>.</li>
         </ul>
 
-        <h3>Undergraduate Thesis Researcher, BRAC University</h3>
+        <h2>Undergraduate Thesis Researcher at BRAC University</h2>
         <p class="meta">Dhaka, Bangladesh | Jan 2025 – Jan 2026 | Supervisor: <strong>Prof. Amitabha Chakrabarty</strong></p>
         <ul>
           <li>Co-developed <strong>Dynamic Gated Distillation</strong>, where a harm-score model guides a small student model between a utility teacher and a safety teacher.</li>
@@ -459,25 +481,25 @@
       <section class="page" data-page="projects">
         <h1>Projects</h1>
 
-        <h3>Omni-DNA Fine-tuning for Regulatory Element Classification</h3>
+        <h2>Omni-DNA Fine-tuning for Regulatory Element Classification</h2>
         <p class="meta">Independent, 2025 | Genomics, LLM Fine-tuning | [<a href="https://github.com/Nabil0090/CSE_443_Bioinformatics" target="_blank" rel="noopener">Code</a>]</p>
         <p>Fine-tuned the Omni-DNA genomic language model to tell whether a human DNA sequence is a promoter or an enhancer. I trained on two Genomic Benchmarks datasets, with 36,131 promoter and 27,791 enhancer sequences.</p>
         <p>Accuracy on promoters rose from 45.7% before fine-tuning to 96.7% (MCC 0.934). Training on the merged set avoided overfitting to one task and reached 98.5% (MCC 0.833).</p>
 
-        <h3>HR Policy RAG Chatbot</h3>
+        <h2>HR Policy RAG Chatbot</h2>
         <p class="meta">Team project, 2026 | RAG, LlamaIndex, ChromaDB, FastAPI, Streamlit | [<a href="https://github.com/Nabil0090/HR_Policy_bot_with_RAG" target="_blank" rel="noopener">Code</a>]</p>
         <p>A RAG chatbot that answers employee HR policy questions. Users can upload their own documents, and each query is routed between those files and the central policy knowledge base.</p>
         <p>The knowledge base covers seven HR documents, including three public employee handbooks. Each user has a secure login (JWT) and a saved conversation history.</p>
 
-        <h3>Amazon Stock Forecasting</h3>
+        <h2>Amazon Stock Forecasting</h2>
         <p class="meta">LSTM, Time Series, Gradio | [<a href="https://github.com/Nabil0090/stock-prices-forecasting-amazon" target="_blank" rel="noopener">Code</a>]</p>
         <p>LSTM and statistical time-series models trained on five years of Amazon stock data, deployed with a Gradio interface on Hugging Face.</p>
 
-        <h3>Question Answer Classification</h3>
+        <h2>Question Answer Classification</h2>
         <p class="meta">NLP, Neural Networks | [<a href="https://github.com/Nabil0090/CSE-440-NLP-/blob/main/CSE_440_Project_(QA_Classification).ipynb" target="_blank" rel="noopener">Code</a>]</p>
         <p>Machine learning and neural network models for classifying question-answer pairs, built for the NLP course (CSE440).</p>
 
-        <h3>Food Ordering Application</h3>
+        <h2>Food Ordering Application</h2>
         <p class="meta">MERN Stack | [<a href="https://github.com/Nabil0090/Food-Order-App" target="_blank" rel="noopener">Code</a>]</p>
         <p>A full-stack food ordering app built for the System Design course (CSE471).</p>
 
@@ -566,7 +588,8 @@
 
   <footer>
     <div class="wrap">
-      <p>© 2026 Nabil Walid Rafat. Last updated December 2026. Design based on <a href="https://github.com/academicpages/academicpages.github.io" target="_blank" rel="noopener">AcademicPages</a>.</p>
+      <p class="follow"><strong>Follow:</strong> <a href="https://github.com/Nabil0090" target="_blank" rel="noopener">GitHub</a> <a href="https://www.linkedin.com/in/nabil-walid-rafat-1920362b8/" target="_blank" rel="noopener">LinkedIn</a></p>
+      <p>© 2026 Nabil Walid Rafat. Design based on <a href="https://github.com/academicpages/academicpages.github.io" target="_blank" rel="noopener">AcademicPages</a>.</p>
     </div>
   </footer>
 
@@ -581,7 +604,7 @@
         pages.forEach(function (p) { p.classList.toggle("active", p.dataset.page === name); });
         links.forEach(function (a) {
           var on = a.getAttribute("href") === "#" + name;
-          a.classList.toggle("selected", on && name !== "home");
+          a.classList.toggle("selected", on);
           if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
         });
         var title = name.charAt(0).toUpperCase() + name.slice(1);
@@ -594,7 +617,6 @@
 
       function label() {
         var dark = root.dataset.theme === "dark";
-        btn.querySelector(".theme-label").textContent = dark ? "Light" : "Dark";
         btn.setAttribute("aria-label", "Switch to " + (dark ? "light" : "dark") + " mode");
       }
 
